@@ -2055,6 +2055,83 @@
           ]
         },
         {
+          "name": "MCCI Catena STM32 Boards",
+          "architecture": "stm32",
+          "version": "3.3.0",
+          "category": "Contributed",
+          "help": {
+            "online": "https://forum.mcci.io"
+          },
+          "url": "https://github.com/mcci-catena/Arduino_Core_STM32/archive/refs/tags/v3.3.0.tar.gz",
+          "archiveFileName": "Arduino_Core_STM32-3.3.0.tar.gz",
+          "checksum": "SHA-256:f54ef1c7aac7960fabc4e8fa2b34cf93ef9b80a5910f52e06952d238e99018f0",
+          "size": "7503061",
+          "boards": [
+            {
+              "name": "Catena4551"
+            },
+            {
+              "name": "Catena4610"
+            },
+            {
+              "name": "Catena4611"
+            },
+            {
+              "name": "Catena4612"
+            },
+            {
+              "name": "Catena4617"
+            },
+            {
+              "name": "Catena4618"
+            },
+            {
+              "name": "Catena4630"
+            },
+            {
+              "name": "Catena4801"
+            },
+            {
+              "name": "Catena4802"
+            },
+            {
+              "name": "Catena5220"
+            },
+            {
+              "name": "Catena5230"
+            },
+            {
+              "name": "Model4916"
+            },
+            {
+              "name": "Model4917"
+            },
+            {
+              "name": "Model4931"
+            },
+            {
+              "name": "Model4933"
+            }
+          ],
+          "toolsDependencies": [
+            {
+              "version": "6-2017-q2-update",
+              "name": "arm-none-eabi-gcc",
+              "packager": "mcci"
+            },
+            {
+              "version": "2018.3.23-mcci",
+              "name": "STM32Tools",
+              "packager": "mcci"
+            },
+            {
+              "packager": "arduino",
+              "name": "CMSIS",
+              "version": "4.5.0"
+            }
+          ]
+        },
+        {
           "name": "MCCI Connection Exerciser ",
           "architecture": "avr",
           "version": "1.0.0",
